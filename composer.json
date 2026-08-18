@@ -1,0 +1,13 @@
+{
+    "name": "yureeku/backend-encrypt-main2",
+    "authors": [
+        {
+            "name": "hearis71",
+            "email": "hearis71@gmail.com"
+        }
+    ],
+    "require": {
+        "tecnickcom/tcpdf": "^6.11",
+        "setasign/fpdi": "^2.6"
+    }
+}
